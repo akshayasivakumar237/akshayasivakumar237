@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi there, I'm Akshaya Sivakumar! 👋
 
-<!--
-**akshayasivakumar237/akshayasivakumar237** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### CSE Undergraduate | Generative AI Enthusiast | Aspiring Software Developer
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I'm a Computer Science undergraduate passionate about technology, innovation and building solutions that make a difference.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy exploring Artificial Intelligence, experimenting with new technologies and continuously improving my programming skills.
+
+---
+
+### 👩‍💻 About Me
+
+- 🎓 Computer Science Engineering Undergraduate at VIT-AP University.
+- 🤖 Interested in Generative AI and Artificial Intelligence.
+- 💻 Exploring Python, C++ and Java.
+- 🌱 Currently learning Git, GitHub and software development.
+- 🚀 Interested in building practical AI-powered applications.
+- 🎯 Always curious to learn, create and grow!
+
+---
+
+### 🛠️ Technical Skills
+
+**Programming Languages**
+
+- Python
+- Java
+- C++
+
+**Areas of Interest**
+
+- Generative AI
+- Artificial Intelligence
+- Machine Learning
+- Software Development
+- Prompt Engineering
+
+**Tools & Platforms**
+
+- Git
+- GitHub
+- Visual Studio Code
+- n8n
+- Lovable AI
+
+---
+
+### 🚀 Projects
+
+Currently working towards building my first AI-based application. Stay tuned for my upcoming projects!
+
+---
+
+### 🌐 Connect With Me
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/akshaya-sivakumar-613027425/)
+- 🐙 [GitHub](https://github.com/akshayasivakumar237)
+
+---
+
+### ✨ A Little About My Journey
+
+"Learning, growing, inspiring."
+
+I believe in continuous learning, exploring new possibilities and turning ideas into meaningful projects.
+
+Thanks for visiting my profile! 😊
